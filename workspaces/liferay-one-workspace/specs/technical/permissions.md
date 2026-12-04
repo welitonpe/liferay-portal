@@ -228,7 +228,7 @@ These are the grants at scope 1 and scope 4 that do not name a custom object.
 | `com.liferay.dynamic.data.mapping.model.DDMStructure-com.liferay.journal.model.JournalArticle` | Guest | `VIEW` on the `ANNOUNCEMENT` structure | 4 | L744 |
 | `com.liferay.expando.kernel.model.ExpandoColumn` | Guest | `VIEW` | 1 | L753 |
 | `com.liferay.expando.kernel.model.ExpandoColumn` | Provisioning Administrator | `UPDATE`, `VIEW` | 1 | L762 |
-| `com.liferay.expando.kernel.model.ExpandoColumn` | User | `VIEW` | 1 | L772 |
+| `com.liferay.expando.kernel.model.ExpandoColumn` | User | `UPDATE`, `VIEW` | 1 | L772 |
 | `com.liferay.oauth2.provider.model.OAuth2Application` | User | `CREATE_TOKEN` | 1 | L947 |
 | `com.liferay.portal.kernel.model.Role` | Finance Administrator | `VIEW` on its own role | 4 | L1093 |
 | `com.liferay.portal.kernel.model.Role` | Liferay Staff | `VIEW` on its own role | 4 | L1102 |
